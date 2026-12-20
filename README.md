@@ -1,9 +1,9 @@
 # Seokhee Lee
 
-Software Engineer · Open Source Developer
+Software Engineer
 
-Software engineer working across web, native applications,
-and AI infrastructure.
+Interested in software architecture, AI systems,
+and native application development.
 
 ## Current Interests
 
